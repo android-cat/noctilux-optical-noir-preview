@@ -6,22 +6,24 @@
 
 比較と選定理由は [`DIRECTION.md`](./DIRECTION.md) を参照。採用案は **光学ノワール**。
 
+## 限定公開 URL
+
+https://android-cat.github.io/noctilux-optical-noir-preview/
+
+アクセスコード:
+
+```
+NOCTILUX-PREVIEW
+```
+
+`robots: noindex` とセッションゲートで、パブリッシャー／協業向けに限定。
+
 ## 開発
 
 ```bash
 npm install
 npm run dev
 ```
-
-## 限定公開アクセス
-
-プレビューゲートのコード:
-
-```
-NOCTILUX-PREVIEW
-```
-
-`robots: noindex` とセッションゲートで関係者向けに限定。
 
 ## ビルド
 
