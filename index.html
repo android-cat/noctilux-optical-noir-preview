@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NOCTILUX — 光と沈黙で体験を切り取るゲームスタジオ。限定プレビュー。"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>NOCTILUX — Optical Noir Preview</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Syne:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="grain" aria-hidden="true"></div>
+
+    <div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div class="gate__panel">
+        <p class="gate__label">Limited Preview · Publishing &amp; Partners</p>
+        <h1 id="gate-title" class="gate__brand">NOCTILUX</h1>
+        <p class="gate__copy">パブリッシャー／協業向けの非公開プレビューです。アクセスコードを入力してください。</p>
+        <form id="gate-form" class="gate__form" autocomplete="off">
+          <label class="sr-only" for="gate-code">アクセスコード</label>
+          <input
+            id="gate-code"
+            name="code"
+            type="password"
+            autocomplete="new-password"
+            placeholder="Access code"
+            required
+            maxlength="64"
+          />
+          <button type="submit">Enter</button>
+        </form>
+        <p id="gate-error" class="gate__error" hidden>コードが違います。</p>
+      </div>
+    </div>
+
+    <div id="site" class="site" hidden>
+      <header class="top">
+        <a class="top__brand" href="#top">NOCTILUX</a>
+        <nav class="top__nav" aria-label="Primary">
+          <a href="#works">Works</a>
+          <a href="#studio">Studio</a>
+          <a href="#contact" class="top__cta">Contact</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-label="Hero">
+          <div class="hero__optics" aria-hidden="true">
+            <div class="hero__flare hero__flare--a" data-parallax="0.08"></div>
+            <div class="hero__flare hero__flare--b" data-parallax="0.14"></div>
+            <div class="hero__flare hero__flare--c" data-parallax="0.05"></div>
+            <div class="hero__anamorphic" data-parallax="0.1"></div>
+            <svg class="hero__aperture" viewBox="0 0 200 200" data-parallax="0.03">
+              <defs>
+                <radialGradient id="pupil" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#9ff5ef" stop-opacity="0.55" />
+                  <stop offset="35%" stop-color="#1a3a3a" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#050508" stop-opacity="0.95" />
+                </radialGradient>
+                <clipPath id="iris">
+                  <circle cx="100" cy="100" r="78" />
+                </clipPath>
+              </defs>
+              <circle cx="100" cy="100" r="78" fill="url(#pupil)" />
+              <g clip-path="url(#iris)" class="hero__blades">
+                <path d="M100 22 L168 60 L100 100 Z" />
+                <path d="M168 60 L178 138 L100 100 Z" />
+                <path d="M178 138 L118 178 L100 100 Z" />
+                <path d="M118 178 L42 158 L100 100 Z" />
+                <path d="M42 158 L22 82 L100 100 Z" />
+                <path d="M22 82 L100 22 L100 100 Z" />
+              </g>
+              <circle class="hero__ring" cx="100" cy="100" r="86" />
+              <circle class="hero__ring hero__ring--mid" cx="100" cy="100" r="64" />
+              <circle class="hero__ring hero__ring--inner" cx="100" cy="100" r="28" />
+              <line class="hero__ray" x1="100" y1="100" x2="188" y2="72" />
+              <line class="hero__ray" x1="100" y1="100" x2="22" y2="118" />
+            </svg>
+            <div class="hero__veil"></div>
+          </div>
+
+          <div class="hero__content">
+            <p class="hero__brand">NOCTILUX</p>
+            <h1 class="hero__title">光の縁で、<br />物語を切り取る。</h1>
+            <p class="hero__lead">
+              レンズの奥にある沈黙と、影の輪郭から生まれる体験を設計するゲームスタジオ。
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#works">作品を見る</a>
+              <a class="btn btn--ghost" href="#contact">協業・採用の相談</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="works" class="section works">
+          <div class="section__head">
+            <p class="section__label">Selected Works</p>
+            <h2 class="section__title">光量が足りない場所で、<br />体験は濃くなる。</h2>
+          </div>
+          <ul class="works__list">
+            <li class="works__item">
+              <article>
+                <div class="works__art works__art--afterimage" aria-hidden="true">
+                  <span class="works__ghost"></span>
+                  <span class="works__ghost works__ghost--lag"></span>
+                </div>
+                <div class="works__body">
+                  <p class="works__meta">2026 · PC / Console · Narrative Action</p>
+                  <h3 class="works__name">Afterimage</h3>
+                  <p class="works__desc">
+                    雨のネオン街で、0.8秒遅れて現れる自分の残像だけが通行人の嘘を暴く。リードタイトル。
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="works__item">
+              <article>
+                <div class="works__art works__art--glass" aria-hidden="true">
+                  <span class="works__shard"></span>
+                  <span class="works__shard works__shard--b"></span>
+                  <span class="works__shard works__shard--c"></span>
+                </div>
+                <div class="works__body">
+                  <p class="works__meta">2025 · PC · Puzzle Thriller</p>
+                  <h3 class="works__name">Glass Witness</h3>
+                  <p class="works__desc">
+                    法廷のガラス越しに見える三人の証言を、屈折角で重ね合わせて矛盾を合わせる。
+                  </p>
+                </div>
+              </article>
+            </li>
+            <li class="works__item">
+              <article>
+                <div class="works__art works__art--fstop" aria-hidden="true">
+                  <span class="works__iris"></span>
+                </div>
+                <div class="works__body">
+                  <p class="works__meta">In Production · Stealth</p>
+                  <h3 class="works__name">Silent F-Stop</h3>
+                  <p class="works__desc">
+                    絞りを開くほど世界は明るく、敵の聴覚も鋭くなる。露出と潜伏のトレードオフが核。
+                  </p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </section>
+
+        <section id="studio" class="section studio">
+          <div class="section__head">
+            <p class="section__label">Studio</p>
+            <h2 class="section__title">光学のように、<br />感情を設計する。</h2>
+            <p class="section__copy">
+              NOCTILUXは、演出・サウンド・操作の「露出」を一枚の画として調律します。派手さより、見えた瞬間に残る輪郭を大切にしています。
+            </p>
+          </div>
+        </section>
+
+        <section id="contact" class="section contact">
+          <div class="section__head">
+            <p class="section__label">Contact</p>
+            <h2 class="section__title">次の露出を、一緒に。</h2>
+            <p class="section__copy">
+              パブリッシング、共同開発、採用のご相談を受け付けています。
+            </p>
+            <a class="btn btn--primary" href="mailto:preview@noctilux.studio">preview@noctilux.studio</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> NOCTILUX Studio · Optical Noir Preview</p>
+        <p class="footer__note">Private preview — do not redistribute.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
